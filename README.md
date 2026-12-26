@@ -1,57 +1,41 @@
 <h1 align="center">Hi, I'm Sanket Kumar 👋</h1>
-<h3 align="center">Full Stack Developer | Building AI/LLM & RAG Systems</h3>
-
+<p align="center"><strong>AI Engineer · Generative AI · Full-Stack Development</strong></p>
 <p align="center">
-  <img src="https://img.shields.io/badge/React.js-20232A?style=flat&logo=react&logoColor=61DAFB" />
-  <img src="https://img.shields.io/badge/Node.js-339933?style=flat&logo=node.js&logoColor=white" />
-  <img src="https://img.shields.io/badge/Express.js-000000?style=flat&logo=express&logoColor=white" />
-  <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black" />
+  <a href="https://sanket-ai-zt8e.onrender.com/"><strong>Try Sanket AI</strong></a> ·
+  <a href="https://sanket-ai-zt8e.onrender.com/api/resume">Resume</a> ·
+  <a href="https://www.linkedin.com/in/sanket-kumar-dev/">LinkedIn</a> ·
+  <a href="mailto:kumarsanket520@gmail.com">Email</a>
 </p>
 
----
+I build AI applications that let you check the evidence behind an answer. In **Sanket AI**, you can trace a skill back to my code. In **AskMyTechDocs**, you can trace an answer back to a passage in your documents.
 
-### 🧑‍💻 About Me
+I earned my MCA in 2025 and live in Ranchi, India. I'm available immediately for entry-level AI engineering roles and paid internships, remotely or anywhere in India.
 
-- 🎓 MCA graduate, currently looking for an entry-level **Software Developer / Full Stack Developer** role
-- 🛠️ I build full-stack web applications with **React.js, Node.js, Express.js, and MongoDB**
-- 🤖 Recently diving deep into **AI/LLM-powered systems** — built a Retrieval-Augmented Generation (RAG) pipeline from scratch
-- 🌱 Currently exploring hybrid retrieval, vector search, and LLM tooling
-- 📫 Reach me at **kumarsanket520@gmail.com**
+## Featured projects
 
----
+### [Sanket AI](https://github.com/SanketKumarDev/ai-portfolio-assistant) · [Live demo](https://sanket-ai-zt8e.onrender.com/)
 
-### 🚀 Featured Projects
+Paste a job description or upload a PDF, DOCX or text file. The assistant links matching skills to specific GitHub files and flags requirements my projects don't demonstrate. I built the streaming API with FastAPI and Groq, validated structured responses with Pydantic and added checks for off-topic questions and prompt injection.
 
-**[RAG Document QA System — AskMyTechDocs](https://github.com/SanketKumarDev/production-rag-document-qa)**
-A Retrieval-Augmented Generation system for question answering over documents. Combines BM25 + FAISS hybrid retrieval, Cross-Encoder reranking, citation enforcement, and local LLM inference via Ollama.
-`Python` `FastAPI` `RAG` `FAISS` `BM25` `Sentence Transformers` `Cross-Encoder` `Ollama`
+**Try asking** “Where has Sanket used Python, and what did he build with it?”
 
-**[DevConnect](https://github.com/SanketKumarDev/Dev-Connect)** — [Live Demo](https://dev-connect-six-sepia.vercel.app/)
-A full-stack developer social platform — posts, likes, comments, follow system, and JWT authentication.
-`React.js` `Node.js` `Express.js` `MongoDB` `JWT`
+### [AskMyTechDocs](https://github.com/SanketKumarDev/production-rag-document-qa)
 
-**[Real-Time Chat Application](https://github.com/SanketKumarDev/Real-Time_Chat-Application)** — [Live Demo](https://real-time-chat-application-ans0.onrender.com/)
-A real-time messaging app with one-to-one chat, live typing indicators, and online presence via WebSockets.
-`Node.js` `Socket.io` `Express.js` `MongoDB`
+A retrieval-augmented generation (RAG) app for PDFs and text files. I combined BM25 keyword search with FAISS vector search, reranked the results with a cross-encoder and ran Llama 3.2 locally through Ollama. I used Precision@K and mean reciprocal rank to evaluate retrieval and checked citations against the retrieved passages.
 
----
+### [DevConnect](https://github.com/SanketKumarDev/Dev-Connect) · [Live demo](https://dev-connect-six-sepia.vercel.app/)
 
-### 🛠️ Tech Stack
+A social network where developers create profiles, publish posts and follow each other. I built the React interface, implemented JWT authentication and deployed the frontend to Vercel and the Express API to Render.
 
-**Languages:** JavaScript, Python, Java, HTML5, CSS3
-**Frontend:** React.js, Bootstrap, Streamlit
-**Backend:** Node.js, Express.js, FastAPI, REST APIs
-**AI/ML:** RAG, FAISS, BM25, Sentence Transformers, Cross-Encoder Reranking, Ollama
-**Database:** MongoDB, MySQL
-**Tools:** Git, GitHub Actions (CI/CD), Postman, Socket.io
-**Cloud:** GCP, AWS, Vercel, Render, Netlify
+## Tools I use
 
----
+| Area | Technologies |
+| --- | --- |
+| AI applications | Python, Groq API, Ollama, prompt engineering, Streamlit |
+| Search and evaluation | Sentence Transformers, FAISS, BM25, reranking, RAG evaluation |
+| APIs and data | FastAPI, Pydantic, Node.js, Express, REST APIs, MongoDB, MySQL |
+| Frontend | JavaScript, React, HTML, CSS |
+| Testing and deployment | pytest, GitHub Actions, Docker, Render, Vercel |
+| Cloud platforms | AWS, Google Cloud |
 
-### 🔗 Connect with Me
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sanket-kumar-dev/)
-[![Email](https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:kumarsanket520@gmail.com)
+[Get in touch](mailto:kumarsanket520@gmail.com) · [Connect on LinkedIn](https://www.linkedin.com/in/sanket-kumar-dev/)
