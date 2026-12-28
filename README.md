@@ -1,6 +1,9 @@
 <h1 align="center">Hi, I'm Sanket Kumar 👋</h1>
 <p align="center"><strong>AI Engineer · Generative AI · Full-Stack Development</strong></p>
 <p align="center">
+  <a href="https://learn.microsoft.com/en-us/users/sanketkumar-3134/credentials/a02eb7cb3a7079f1"><img src="./azure-certification.svg" alt="Microsoft Certified: Azure AI Cloud Developer Associate — verify on Microsoft Learn" width="410"></a>
+</p>
+<p align="center">
   <a href="https://sanket-ai-zt8e.onrender.com/"><strong>Try Sanket AI</strong></a> ·
   <a href="https://sanket-ai-zt8e.onrender.com/api/resume">Resume</a> ·
   <a href="https://www.linkedin.com/in/sanket-kumar-dev/">LinkedIn</a> ·
@@ -36,6 +39,6 @@ A social network where developers create profiles, publish posts and follow each
 | APIs and data | FastAPI, Pydantic, Node.js, Express, REST APIs, MongoDB, MySQL |
 | Frontend | JavaScript, React, HTML, CSS |
 | Testing and deployment | pytest, GitHub Actions, Docker, Render, Vercel |
-| Cloud platforms | AWS, Google Cloud |
+| Cloud platforms | Microsoft Azure, Azure Container Apps, AWS, Google Cloud |
 
 [Get in touch](mailto:kumarsanket520@gmail.com) · [Connect on LinkedIn](https://www.linkedin.com/in/sanket-kumar-dev/)
